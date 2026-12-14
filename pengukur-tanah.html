@@ -41,7 +41,12 @@
   .lbl:before{display:none}
   .search{position:absolute;top:12px;right:12px;z-index:1000;width:260px}
   .search input{margin:0;box-shadow:0 1px 4px rgba(0,0,0,.25)}
-  @media (max-width:760px){body{flex-direction:column-reverse;height:auto}aside{width:100%;min-width:0;border-right:0}#map{height:55vh;flex:none}}
+  @media (max-width:760px){
+    body{flex-direction:column;height:auto;min-height:100vh}
+    #map{order:1;width:100%;height:60vh;min-height:60vh;flex:none}
+    aside{order:2;width:100%;min-width:0;border-right:0;border-top:1px solid var(--line)}
+    .search{width:calc(100% - 80px);max-width:260px}
+  }
 </style>
 </head>
 <body>
